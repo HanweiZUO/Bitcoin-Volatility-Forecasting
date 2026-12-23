@@ -1,0 +1,21 @@
+# Local environment
+.idea/
+.venv/
+.deps/
+.ml_lib/
+.torch_lib/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Rebuilt from the supplied raw data
+/data/processed/
+/05_report/
+*.pt
+*.joblib
+/04_models/*/results/predictions.csv
+/04_models/*/results/comparison.png
+/03_eda/tables/
+/03_eda/figures/
+/03_eda/EDA.html
+!01_raw_data/binance_5m/*.zip

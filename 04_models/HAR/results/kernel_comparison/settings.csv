@@ -1,0 +1,7 @@
+year,model,C,epsilon
+2023,LinearSVR,1.0,0.08
+2023,SVR,1.0,0.08
+2024,LinearSVR,1.0,0.15
+2024,SVR,0.3,0.15
+2025,LinearSVR,0.3,0.15
+2025,SVR,0.3,0.15

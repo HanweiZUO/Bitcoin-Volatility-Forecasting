@@ -1,0 +1,2 @@
+year,validation_rmse,svr__C,svr__epsilon,svr__gamma
+2025,0.22623696982544397,0.3,0.15,scale
